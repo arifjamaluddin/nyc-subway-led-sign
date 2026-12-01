@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dev/out/
+sounds/
+voices/
+*.bdf
+!dev/fonts/*.bdf
+state*.json
